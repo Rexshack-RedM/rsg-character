@@ -2,6 +2,11 @@
 
 All notable changes to rsg-character. Newest first. Versions follow `fxmanifest.lua`.
 
+## 3.5.1
+
+### Changed
+- At session start the game loading screen is told to finish (`endLoading`) 1.5 seconds before it is closed, so it can show its ready state and fade its music.
+
 ## 3.5.0
 
 ### Changed

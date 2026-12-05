@@ -623,6 +623,9 @@ local function StartCharSelect()
     FreezeEntityPosition(PlayerPedId(), true)
     SetEntityVisible(PlayerPedId(), false, false)
     Wait(500)
+    -- let the loading screen show "Ready" and fade its music before it is closed
+    SendLoadingScreenMessage(json.encode({ type = 'endLoading' }))
+    Wait(1500)
     ShutdownLoadingScreen()
     ShutdownLoadingScreenNui()
 

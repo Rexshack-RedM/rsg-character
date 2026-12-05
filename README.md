@@ -1,6 +1,6 @@
 # rsg-character
 
-**Version 3.5.0**
+**Version 3.5.1**
 
 Character selection, character creation, clothing stores, wardrobe and spawn selection for **RSG-Core** (RedM).
 
