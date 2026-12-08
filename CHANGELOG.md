@@ -2,6 +2,11 @@
 
 All notable changes to rsg-character. Newest first. Versions follow `fxmanifest.lua`.
 
+## 3.6.3
+
+### Fixed
+- After `/resetskin`, the creator ped floated with its head in the ceiling (it stayed frozen from character select).
+
 ## 3.6.2
 
 ### Fixed
